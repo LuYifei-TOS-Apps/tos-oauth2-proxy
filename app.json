@@ -1,0 +1,33 @@
+{
+  "id": "oauth2-proxy",
+  "recipe": "oauth2-proxy-v1",
+  "version": "7.15.6.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-oauth2-proxy#readme",
+  "official": "https://oauth2-proxy.github.io/oauth2-proxy/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "OAuth2 Proxy",
+      "auth": "OAuth2 Proxy contributors",
+      "descript": "Protect web applications behind a proxy with OAuth or OpenID Connect login.",
+      "important": "Listens on NAS loopback port 19183. Configure an identity provider and protected upstream for deployment.",
+      "release_note": "First TOS release with persistent configuration and a password-protected local sample."
+    },
+    "zh-cn": {
+      "name": "OAuth2 Proxy",
+      "auth": "OAuth2 Proxy 贡献者",
+      "descript": "通过 OAuth 或 OpenID Connect 登录保护代理后的 Web 应用。",
+      "important": "绑定 NAS 本机回环端口 19183。部署前请配置身份提供商及受保护的上游服务。",
+      "release_note": "首次发布 TOS 版本，支持持久化配置，附带密码保护的本地示例。"
+    },
+    "zh-hk": {
+      "name": "OAuth2 Proxy",
+      "auth": "OAuth2 Proxy 貢獻者",
+      "descript": "透過 OAuth 或 OpenID Connect 登入保護代理後的網頁應用程式。",
+      "important": "綁定 NAS 本機回環連接埠 19183。部署前請設定身分提供者及受保護的上游服務。",
+      "release_note": "首次發佈 TOS 版本，支援持久化設定，附有密碼保護的本機範例。"
+    }
+  }
+}
