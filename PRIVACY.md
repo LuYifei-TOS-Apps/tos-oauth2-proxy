@@ -4,7 +4,7 @@ The NAS administrator operates the proxy and controls its configuration, credent
 
 ## Processing and storage
 
-OAuth2 Proxy handles HTTP requests, authentication credentials, cookies, tokens, and identity claims as configured. The `/config` Docker volume contains settings, the generated local test credentials and the cookie signing secret. Users' browsers hold session cookies in the default storage mode. Operational logs can include client addresses, usernames and requested paths. Avoid sharing unredacted logs.
+OAuth2 Proxy handles HTTP requests, authentication credentials, cookies, tokens, and identity claims as configured. The application data directory mounted at `/config` contains settings, the generated local test credentials and the cookie signing secret. Users' browsers hold session cookies in the default storage mode. Operational logs can include client addresses, usernames and requested paths. Avoid sharing unredacted logs.
 
 ## Sharing and external services
 
@@ -12,4 +12,4 @@ The starter proxy serves a loopback-only local sample. When configured for OAuth
 
 ## Retention and data requests
 
-The NAS administrator manages local data, forwarding rules, credentials, session expiry and backups. Users may remove local session cookies from their browsers. Confirm the relevant Docker volume and TOS uninstall options before removing configuration. For packaging support, use this repository's issue tracker and omit private request data, credentials and cookies.
+The NAS administrator manages local data, forwarding rules, credentials, session expiry and backups. Users may remove local session cookies from their browsers. Confirm the application data directory and TOS uninstall options before removing configuration. For packaging support, use this repository's issue tracker and omit private request data, credentials and cookies.
